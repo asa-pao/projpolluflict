@@ -1,7 +1,7 @@
 # Project on Pollution and Conflict Intensity
 
 ## Organization
-Due to large file sizes, github will not allow uploads of my data. Uploads of figures and images will be hosted on this repo.
+Due to large file sizes, github will not allow uploads of my data. Uploads of small data, figures, and code will be hosted on this repo.
 
 
 ACLED Visualization:
