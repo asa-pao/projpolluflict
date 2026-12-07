@@ -1,0 +1,5 @@
+specification,n,coef,ci_low,ci_high,p
+log(1 + acled_events),1575,-1.31,-2.556,-0.065,0.039
+any acled_events (yes/no),1575,-2.386,-4.452,-0.32,0.024
+log(1 + viina_events),1575,-0.801,-1.684,0.082,0.076
+any viina_events (yes/no),1575,-0.081,-2.303,2.141,0.943
