@@ -1,0 +1,2 @@
+this was the failed part 1
+decided to move away from small clusters due to coarse resolution (both temporally and spatially)
