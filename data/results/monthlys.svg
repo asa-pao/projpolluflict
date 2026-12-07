@@ -1,0 +1,4787 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="329.73962mm"
+   height="209.12714mm"
+   version="1.1"
+   id="svg473"
+   sodipodi:docname="monthlys.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview473"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.7713884"
+     inkscape:cx="906.1583"
+     inkscape:cy="303.99731"
+     inkscape:window-width="2400"
+     inkscape:window-height="1261"
+     inkscape:window-x="2391"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g473" />
+  <title
+     id="title1">monthlys</title>
+  <desc
+     id="desc1">Rendered by Tableau</desc>
+  <defs
+     id="defs91">
+    <clipPath
+       id="clipPath1">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="m 67,697 h 1166 v 65 H 67 v -65"
+         id="path1" />
+    </clipPath>
+    <clipPath
+       id="clipPath2">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M -1,49 H 69 V 699 H -1 V 49"
+         id="path2" />
+    </clipPath>
+    <clipPath
+       id="clipPath3">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path3" />
+    </clipPath>
+    <clipPath
+       id="clipPath4">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path4" />
+    </clipPath>
+    <clipPath
+       id="clipPath5">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path5" />
+    </clipPath>
+    <clipPath
+       id="clipPath6">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path6" />
+    </clipPath>
+    <clipPath
+       id="clipPath7">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path7" />
+    </clipPath>
+    <clipPath
+       id="clipPath8">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path8" />
+    </clipPath>
+    <clipPath
+       id="clipPath9">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path9" />
+    </clipPath>
+    <clipPath
+       id="clipPath10">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path10" />
+    </clipPath>
+    <clipPath
+       id="clipPath11">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path11" />
+    </clipPath>
+    <clipPath
+       id="clipPath12">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path12" />
+    </clipPath>
+    <clipPath
+       id="clipPath13">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path13" />
+    </clipPath>
+    <clipPath
+       id="clipPath14">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path14" />
+    </clipPath>
+    <clipPath
+       id="clipPath15">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path15" />
+    </clipPath>
+    <clipPath
+       id="clipPath16">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path16" />
+    </clipPath>
+    <clipPath
+       id="clipPath17">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path17" />
+    </clipPath>
+    <clipPath
+       id="clipPath18">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path18" />
+    </clipPath>
+    <clipPath
+       id="clipPath19">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path19" />
+    </clipPath>
+    <clipPath
+       id="clipPath20">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path20" />
+    </clipPath>
+    <clipPath
+       id="clipPath21">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path21" />
+    </clipPath>
+    <clipPath
+       id="clipPath22">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path22" />
+    </clipPath>
+    <clipPath
+       id="clipPath23">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path23" />
+    </clipPath>
+    <clipPath
+       id="clipPath24">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path24" />
+    </clipPath>
+    <clipPath
+       id="clipPath25">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path25" />
+    </clipPath>
+    <clipPath
+       id="clipPath26">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path26" />
+    </clipPath>
+    <clipPath
+       id="clipPath27">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path27" />
+    </clipPath>
+    <clipPath
+       id="clipPath28">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path28" />
+    </clipPath>
+    <clipPath
+       id="clipPath29">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path29" />
+    </clipPath>
+    <clipPath
+       id="clipPath30">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path30" />
+    </clipPath>
+    <clipPath
+       id="clipPath31">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path31" />
+    </clipPath>
+    <clipPath
+       id="clipPath32">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path32" />
+    </clipPath>
+    <clipPath
+       id="clipPath33">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path33" />
+    </clipPath>
+    <clipPath
+       id="clipPath34">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path34" />
+    </clipPath>
+    <clipPath
+       id="clipPath35">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path35" />
+    </clipPath>
+    <clipPath
+       id="clipPath36">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path36" />
+    </clipPath>
+    <clipPath
+       id="clipPath37">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path37" />
+    </clipPath>
+    <clipPath
+       id="clipPath38">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path38" />
+    </clipPath>
+    <clipPath
+       id="clipPath39">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path39" />
+    </clipPath>
+    <clipPath
+       id="clipPath40">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path40" />
+    </clipPath>
+    <clipPath
+       id="clipPath41">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path41" />
+    </clipPath>
+    <clipPath
+       id="clipPath42">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path42" />
+    </clipPath>
+    <clipPath
+       id="clipPath43">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path43" />
+    </clipPath>
+    <clipPath
+       id="clipPath44">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path44" />
+    </clipPath>
+    <clipPath
+       id="clipPath45">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path45" />
+    </clipPath>
+    <clipPath
+       id="clipPath46">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path46" />
+    </clipPath>
+    <clipPath
+       id="clipPath47">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path47" />
+    </clipPath>
+    <clipPath
+       id="clipPath48">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path48" />
+    </clipPath>
+    <clipPath
+       id="clipPath49">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path49" />
+    </clipPath>
+    <clipPath
+       id="clipPath50">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path50" />
+    </clipPath>
+    <clipPath
+       id="clipPath51">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path51" />
+    </clipPath>
+    <clipPath
+       id="clipPath52">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path52" />
+    </clipPath>
+    <clipPath
+       id="clipPath53">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path53" />
+    </clipPath>
+    <clipPath
+       id="clipPath54">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path54" />
+    </clipPath>
+    <clipPath
+       id="clipPath55">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path55" />
+    </clipPath>
+    <clipPath
+       id="clipPath56">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path56" />
+    </clipPath>
+    <clipPath
+       id="clipPath57">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path57" />
+    </clipPath>
+    <clipPath
+       id="clipPath58">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path58" />
+    </clipPath>
+    <clipPath
+       id="clipPath59">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path59" />
+    </clipPath>
+    <clipPath
+       id="clipPath60">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path60" />
+    </clipPath>
+    <clipPath
+       id="clipPath61">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path61" />
+    </clipPath>
+    <clipPath
+       id="clipPath62">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path62" />
+    </clipPath>
+    <clipPath
+       id="clipPath63">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path63" />
+    </clipPath>
+    <clipPath
+       id="clipPath64">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path64" />
+    </clipPath>
+    <clipPath
+       id="clipPath65">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path65" />
+    </clipPath>
+    <clipPath
+       id="clipPath66">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path66" />
+    </clipPath>
+    <clipPath
+       id="clipPath67">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path67" />
+    </clipPath>
+    <clipPath
+       id="clipPath68">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path68" />
+    </clipPath>
+    <clipPath
+       id="clipPath69">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path69" />
+    </clipPath>
+    <clipPath
+       id="clipPath70">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path70" />
+    </clipPath>
+    <clipPath
+       id="clipPath71">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path71" />
+    </clipPath>
+    <clipPath
+       id="clipPath72">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path72" />
+    </clipPath>
+    <clipPath
+       id="clipPath73">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path73" />
+    </clipPath>
+    <clipPath
+       id="clipPath74">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path74" />
+    </clipPath>
+    <clipPath
+       id="clipPath75">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path75" />
+    </clipPath>
+    <clipPath
+       id="clipPath76">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path76" />
+    </clipPath>
+    <clipPath
+       id="clipPath77">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path77" />
+    </clipPath>
+    <clipPath
+       id="clipPath78">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path78" />
+    </clipPath>
+    <clipPath
+       id="clipPath79">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path79" />
+    </clipPath>
+    <clipPath
+       id="clipPath80">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path80" />
+    </clipPath>
+    <clipPath
+       id="clipPath81">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path81" />
+    </clipPath>
+    <clipPath
+       id="clipPath82">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path82" />
+    </clipPath>
+    <clipPath
+       id="clipPath83">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path83" />
+    </clipPath>
+    <clipPath
+       id="clipPath84">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path84" />
+    </clipPath>
+    <clipPath
+       id="clipPath85">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path85" />
+    </clipPath>
+    <clipPath
+       id="clipPath86">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1232 V 698 H 68 V 50"
+         id="path86" />
+    </clipPath>
+    <clipPath
+       id="clipPath87">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path87" />
+    </clipPath>
+    <clipPath
+       id="clipPath88">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path88" />
+    </clipPath>
+    <clipPath
+       id="clipPath89">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path89" />
+    </clipPath>
+    <clipPath
+       id="clipPath90">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 68,50 H 1233 V 699 H 68 V 50"
+         id="path90" />
+    </clipPath>
+    <clipPath
+       id="clipPath91">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M 0,771 H 142 V 898 H 0 V 771"
+         id="path91" />
+    </clipPath>
+  </defs>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-width="1"
+     fill-rule="evenodd"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     id="g473"
+     transform="translate(14.260002,12.963638)">
+    <g
+       fill="#ffffff"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(1.0115747,0,0,0.88018018,-14.260002,-12.963638)"
+       font-family="'Benton Sans Book'"
+       font-size="13.3333px"
+       font-weight="400"
+       font-style="normal"
+       id="g91"
+       style="stroke-width:1.05977">
+      <rect
+         x="0"
+         y="0"
+         width="1232"
+         height="898"
+         id="rect91"
+         style="stroke-width:1.05977" />
+    </g>
+    <g
+       fill="#ffffff"
+       fill-opacity="1"
+       stroke="none"
+       font-family="'Benton Sans Book'"
+       font-size="13.3333px"
+       font-weight="400"
+       font-style="normal"
+       id="g92">
+      <rect
+         x="0"
+         y="50"
+         width="1232"
+         height="711"
+         id="rect92" />
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g94">
+      <g
+         fill="none"
+         stroke="#000000"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="'Benton Sans Book'"
+         font-size="13.3333px"
+         font-weight="400"
+         font-style="normal"
+         id="g93" />
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g113">
+      <g
+         fill="none"
+         stroke="#f5f5f5"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="butt"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="'Benton Sans Book'"
+         font-size="13.3333px"
+         font-weight="400"
+         font-style="normal"
+         id="g112">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="23,0 23,5 "
+           id="polyline94" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="85,0 85,5 "
+           id="polyline95" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="143,0 143,5 "
+           id="polyline96" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="204,0 204,5 "
+           id="polyline97" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="264,0 264,5 "
+           id="polyline98" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="325,0 325,5 "
+           id="polyline99" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="385,0 385,5 "
+           id="polyline100" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="447,0 447,5 "
+           id="polyline101" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="505,0 505,5 "
+           id="polyline102" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="566,0 566,5 "
+           id="polyline103" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="626,0 626,5 "
+           id="polyline104" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="687,0 687,5 "
+           id="polyline105" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="747,0 747,5 "
+           id="polyline106" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="809,0 809,5 "
+           id="polyline107" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="867,0 867,5 "
+           id="polyline108" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="928,0 928,5 "
+           id="polyline109" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="988,0 988,5 "
+           id="polyline110" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="1049,0 1049,5 "
+           id="polyline111" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="1109,0 1109,5 "
+           id="polyline112" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g132">
+      <g
+         fill="none"
+         stroke="#f5f5f5"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="butt"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="'Benton Sans Book'"
+         font-size="13.3333px"
+         font-weight="400"
+         font-style="normal"
+         id="g131">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="54,0 54,2 "
+           id="polyline113" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="112,0 112,2 "
+           id="polyline114" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="173,0 173,2 "
+           id="polyline115" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="233,0 233,2 "
+           id="polyline116" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="295,0 295,2 "
+           id="polyline117" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="355,0 355,2 "
+           id="polyline118" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="416,0 416,2 "
+           id="polyline119" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="474,0 474,2 "
+           id="polyline120" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="535,0 535,2 "
+           id="polyline121" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="595,0 595,2 "
+           id="polyline122" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="657,0 657,2 "
+           id="polyline123" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="717,0 717,2 "
+           id="polyline124" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="778,0 778,2 "
+           id="polyline125" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="836,0 836,2 "
+           id="polyline126" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="897,0 897,2 "
+           id="polyline127" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="957,0 957,2 "
+           id="polyline128" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="1019,0 1019,2 "
+           id="polyline129" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="1079,0 1079,2 "
+           id="polyline130" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="1140,0 1140,2 "
+           id="polyline131" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g134">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g133">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="1.9375"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text132">12/2020</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g136">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g135">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="62.0938"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text134">2/2021</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g138">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g137">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="121.094"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text136">4/2021</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g140">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g139">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="181.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text138">6/2021</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g142">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g141">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="242.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text140">8/2021</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g144">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g143">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="297.93799"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text142">10/2021</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g146">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g145">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="358.43799"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text144">12/2021</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g148">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g147">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="424.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text146">2/2022</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g150">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g149">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="483.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text148">4/2022</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g152">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g151">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="543.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text150">6/2022</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g154">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g153">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="604.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text152">8/2022</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g156">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g155">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="659.93799"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text154">10/2022</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g158">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g157">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="720.43799"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text156">12/2022</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g160">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g159">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="786.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text158">2/2023</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g162">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g161">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="845.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text160">4/2023</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g164">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g163">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="905.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text162">6/2023</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g166">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g165">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="966.09399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text164">8/2023</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g168">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g167">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="1021.94"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text166">10/2023</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g170">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g169">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="1082.9399"
+           y="21"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text168">12/2023</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath1)"
+       id="g172">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,698)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g171">
+        <text
+           fill="#333333"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="561.18799"
+           y="53"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text170"
+           style="font-style:normal;font-weight:400;font-size:15px;font-family:Arial;fill:#333333;fill-opacity:1;stroke:none"><tspan
+             style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:15px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed,  Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill-rule:nonzero"
+             id="tspan481">Month</tspan></text>
+      </g>
+    </g>
+    <g
+       fill="none"
+       stroke="#333333"
+       stroke-opacity="1"
+       stroke-width="1"
+       stroke-linecap="square"
+       stroke-linejoin="bevel"
+       transform="translate(68,698)"
+       font-family="Arial"
+       font-size="15px"
+       font-weight="400"
+       font-style="normal"
+       id="g173" />
+    <g
+       clip-path="url(#clipPath2)"
+       id="g175">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g174" />
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g183">
+      <g
+         fill="none"
+         stroke="#f5f5f5"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="butt"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g182">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="63,648 68,648 "
+           id="polyline175" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="63,566 68,566 "
+           id="polyline176" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="63,483 68,483 "
+           id="polyline177" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="63,401 68,401 "
+           id="polyline178" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="63,318 68,318 "
+           id="polyline179" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="63,236 68,236 "
+           id="polyline180" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="63,154 68,154 "
+           id="polyline181" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="63,71 68,71 "
+           id="polyline182" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g185">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g184">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="52.671902"
+           y="644"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text183">0</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g187">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g186">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="44.3438"
+           y="571"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text185">10</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g189">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g188">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="44.3438"
+           y="488"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text187">20</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g191">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g190">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="44.3438"
+           y="406"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text189">30</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g193">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g192">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="44.3438"
+           y="323"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text191">40</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g195">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g194">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="44.3438"
+           y="241"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text193">50</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g197">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g196">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="44.3438"
+           y="159"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text195">60</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g199">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g198">
+        <text
+           fill="#666666"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="44.3438"
+           y="76"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text197">70</text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g201">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g200" />
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g203">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="rotate(-90,235.92205,215.34395)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g202">
+        <text
+           fill="#333333"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="0"
+           y="0"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text201"
+           style="font-style:normal;font-weight:400;font-size:15px;font-family:Arial;fill:#333333;fill-opacity:1;stroke:none"><tspan
+             style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:15px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill-rule:nonzero"
+             id="tspan482">Monthly Average/Count</tspan></text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath2)"
+       id="g205">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g204" />
+    </g>
+    <g
+       fill="none"
+       stroke="#666666"
+       stroke-opacity="1"
+       stroke-width="1"
+       stroke-linecap="square"
+       stroke-linejoin="bevel"
+       transform="translate(0,50)"
+       font-family="Arial"
+       font-size="15px"
+       font-weight="400"
+       font-style="normal"
+       id="g206" />
+    <g
+       clip-path="url(#clipPath2)"
+       id="g208">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g207" />
+    </g>
+    <g
+       clip-path="url(#clipPath3)"
+       id="g210">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g209" />
+    </g>
+    <g
+       clip-path="url(#clipPath4)"
+       id="g212">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g211" />
+    </g>
+    <g
+       clip-path="url(#clipPath4)"
+       id="g214">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g213">
+        <rect
+           x="0"
+           y="0"
+           width="1165"
+           height="649"
+           id="rect212" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath4)"
+       id="g216">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g215">
+        <rect
+           x="0"
+           y="0"
+           width="1165"
+           height="649"
+           id="rect214" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath5)"
+       id="g218">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g217" />
+    </g>
+    <g
+       clip-path="url(#clipPath5)"
+       id="g220">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g219">
+        <rect
+           x="0"
+           y="0"
+           width="1165"
+           height="649"
+           id="rect218" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath6)"
+       id="g222">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g221" />
+    </g>
+    <g
+       clip-path="url(#clipPath7)"
+       id="g224">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g223" />
+    </g>
+    <g
+       clip-path="url(#clipPath8)"
+       id="g226">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g225" />
+    </g>
+    <g
+       clip-path="url(#clipPath9)"
+       id="g228">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g227" />
+    </g>
+    <g
+       clip-path="url(#clipPath9)"
+       id="g230">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g229">
+        <rect
+           x="0"
+           y="0"
+           width="1165"
+           height="649"
+           id="rect228" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath10)"
+       id="g232">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g231" />
+    </g>
+    <g
+       clip-path="url(#clipPath11)"
+       id="g234">
+      <g
+         fill="none"
+         stroke="#666666"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g233" />
+    </g>
+    <g
+       clip-path="url(#clipPath12)"
+       id="g236">
+      <g
+         fill="none"
+         stroke="none"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g235" />
+    </g>
+    <g
+       clip-path="url(#clipPath13)"
+       id="g238">
+      <g
+         fill="none"
+         stroke="none"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g237" />
+    </g>
+    <g
+       clip-path="url(#clipPath13)"
+       id="g245">
+      <g
+         fill="none"
+         stroke="#f2f2f2"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g244">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,566 1164,566 "
+           id="polyline238" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,483 1164,483 "
+           id="polyline239" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,401 1164,401 "
+           id="polyline240" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,318 1164,318 "
+           id="polyline241" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,236 1164,236 "
+           id="polyline242" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,154 1164,154 "
+           id="polyline243" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,71 1164,71 "
+           id="polyline244"
+           transform="matrix(0.82945261,0,0,0.82945261,-0.0852737,12.108865)"
+           style="stroke-width:1.20561" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath14)"
+       id="g247">
+      <g
+         fill="none"
+         stroke="#f2f2f2"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g246" />
+    </g>
+    <g
+       clip-path="url(#clipPath15)"
+       id="g249">
+      <g
+         fill="none"
+         stroke="#f2f2f2"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g248" />
+    </g>
+    <g
+       clip-path="url(#clipPath15)"
+       id="g251">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g250">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,648 1164,648 "
+           id="polyline249" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath16)"
+       id="g253">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g252" />
+    </g>
+    <g
+       clip-path="url(#clipPath17)"
+       id="g255">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g254" />
+    </g>
+    <g
+       clip-path="url(#clipPath18)"
+       id="g257">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g256" />
+    </g>
+    <g
+       clip-path="url(#clipPath19)"
+       id="g259">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g258" />
+    </g>
+    <g
+       clip-path="url(#clipPath20)"
+       id="g261">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g260" />
+    </g>
+    <g
+       clip-path="url(#clipPath21)"
+       id="g263">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g262" />
+    </g>
+    <g
+       clip-path="url(#clipPath22)"
+       id="g265">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g264" />
+    </g>
+    <g
+       clip-path="url(#clipPath23)"
+       id="g267">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g266" />
+    </g>
+    <g
+       clip-path="url(#clipPath24)"
+       id="g269">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g268" />
+    </g>
+    <g
+       clip-path="url(#clipPath25)"
+       id="g271">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g270" />
+    </g>
+    <g
+       clip-path="url(#clipPath26)"
+       id="g273">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g272" />
+    </g>
+    <g
+       clip-path="url(#clipPath27)"
+       id="g275">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g274" />
+    </g>
+    <g
+       clip-path="url(#clipPath28)"
+       id="g277">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g276" />
+    </g>
+    <g
+       clip-path="url(#clipPath29)"
+       id="g279">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g278" />
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g281">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g280" />
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g283">
+      <g
+         fill="none"
+         stroke="#4e79a7"
+         stroke-opacity="1"
+         stroke-width="3"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g282">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="54.7727,619.907 85.5238,620.896 113.299,616.693 144.05,597.906 173.809,597.164 204.56,618.671 234.319,612.656 265.07,614.88 295.821,611.914 325.58,608.618 356.331,593.209 386.09,614.551 416.841,624.769 447.592,589.254 475.367,593.868 506.118,570.302 535.878,528.36 566.628,503.557 596.388,469.278 627.139,462.439 657.89,476.694 687.649,500.755 718.4,503.969 748.159,493.504 778.91,492.268 809.661,479.578 837.436,454.776 868.187,471.256 897.946,456.424 928.697,434.917 958.456,441.18 989.207,447.112 1019.96,467.96 1049.72,468.207 1080.47,491.362 1110.23,495.564 "
+           id="polyline281" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g285">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g284">
+        <path
+           vector-effect="none"
+           fill-rule="nonzero"
+           d="M 0,0"
+           id="path283" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g287">
+      <g
+         fill="none"
+         stroke="#b07aa1"
+         stroke-opacity="1"
+         stroke-width="3"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g286">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="85.5238,489.12 113.299,580.073 144.05,611.337 173.809,634.957 204.56,643.174 234.319,638.756 265.07,642.85 295.821,622.533 325.58,583.585 "
+           id="polyline285" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g289">
+      <g
+         fill="none"
+         stroke="#b07aa1"
+         stroke-opacity="1"
+         stroke-width="3"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g288">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="447.592,570.094 475.367,580.772 506.118,627.163 535.878,636.155 566.628,642.667 596.388,641.005 627.139,644.959 657.89,622.91 687.649,586.353 "
+           id="polyline287" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g291">
+      <g
+         fill="none"
+         stroke="#b07aa1"
+         stroke-opacity="1"
+         stroke-width="3"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g290">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="809.661,552.176 837.436,572.851 868.187,630.283 897.946,634.136 928.697,640.237 958.456,642.209 989.207,641.769 1019.96,629.755 1049.72,587.234 "
+           id="polyline289" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g293">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g292">
+        <path
+           vector-effect="none"
+           fill-rule="nonzero"
+           d="M 0,0"
+           id="path291" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g295">
+      <g
+         fill="none"
+         stroke="#76b7b2"
+         stroke-opacity="1"
+         stroke-width="3"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g294">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="54.7727,605.587 85.5238,606.393 113.299,599.914 144.05,584.369 173.809,593.969 204.56,593.167 234.319,576.371 265.07,557.183 295.821,605.926 325.58,603.305 356.331,602.397 386.09,610.642 416.841,617.585 447.592,607.803 475.367,590.819 506.118,579.904 535.878,605.461 566.628,598.912 596.388,594.194 627.139,575.965 657.89,607.525 687.649,611.875 718.4,612.3 748.159,607.829 778.91,598.188 809.661,604.135 837.436,585.309 868.187,575.996 897.946,572.454 928.697,567.644 958.456,580.874 989.207,581.314 1019.96,588.585 1049.72,602.61 1080.47,615.335 1110.23,622.857 "
+           id="polyline293" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g297">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g296">
+        <path
+           vector-effect="none"
+           fill-rule="nonzero"
+           d="M 0,0"
+           id="path295" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g299">
+      <g
+         fill="none"
+         stroke="#e15759"
+         stroke-opacity="1"
+         stroke-width="3"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g298">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="54.7727,234.289 85.5238,326.147 113.299,300.316 144.05,334.939 173.809,440.264 204.56,450.132 234.319,419.216 265.07,373.932 295.821,326.816 325.58,274.279 356.331,207.641 386.09,32.7857 416.841,121.737 447.592,286.051 475.367,294.229 506.118,377.513 535.878,450.966 566.628,414.972 596.388,410.107 627.139,383.209 657.89,428.977 687.649,352.243 718.4,305.714 748.159,404.339 778.91,214.863 809.661,368.57 837.436,375.357 868.187,395.259 897.946,401.219 928.697,450.163 958.456,459.449 989.207,376.032 1019.96,381.539 1049.72,304.431 1080.47,342.4 1110.23,294.559 "
+           id="polyline297" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g301">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g300">
+        <path
+           vector-effect="none"
+           fill-rule="nonzero"
+           d="M 0,0"
+           id="path299" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g303">
+      <g
+         fill="none"
+         stroke="#f28e2b"
+         stroke-opacity="1"
+         stroke-width="3"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g302">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="54.7727,324.742 85.5238,335.34 113.299,326.517 144.05,332.992 173.809,370.074 204.56,397.225 234.319,366.356 265.07,314.796 295.821,337.887 325.58,362.338 356.331,376.92 386.09,368.842 416.841,362.191 447.592,356.604 475.367,340.778 506.118,361.831 535.878,384.22 566.628,409.28 596.388,410.56 627.139,395.938 657.89,412.581 687.649,417.484 718.4,408.776 748.159,389.944 778.91,383.956 809.661,363.584 837.436,365.44 868.187,370.18 897.946,380.988 928.697,369.328 958.456,352.821 989.207,356.844 1019.96,357.71 1049.72,356.806 1080.47,358.782 1110.23,359.237 "
+           id="polyline301" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath30)"
+       id="g305">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g304">
+        <path
+           vector-effect="none"
+           fill-rule="nonzero"
+           d="M 0,0"
+           id="path303" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath31)"
+       id="g307">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g306" />
+    </g>
+    <g
+       clip-path="url(#clipPath32)"
+       id="g309">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g308" />
+    </g>
+    <g
+       clip-path="url(#clipPath33)"
+       id="g311">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g310" />
+    </g>
+    <g
+       clip-path="url(#clipPath34)"
+       id="g313">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g312" />
+    </g>
+    <g
+       clip-path="url(#clipPath35)"
+       id="g315">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g314" />
+    </g>
+    <g
+       clip-path="url(#clipPath36)"
+       id="g317">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g316" />
+    </g>
+    <g
+       clip-path="url(#clipPath37)"
+       id="g319">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g318" />
+    </g>
+    <g
+       clip-path="url(#clipPath38)"
+       id="g321">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g320" />
+    </g>
+    <g
+       clip-path="url(#clipPath39)"
+       id="g323">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g322" />
+    </g>
+    <g
+       clip-path="url(#clipPath40)"
+       id="g325">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g324" />
+    </g>
+    <g
+       clip-path="url(#clipPath41)"
+       id="g327">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g326" />
+    </g>
+    <g
+       clip-path="url(#clipPath42)"
+       id="g329">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g328" />
+    </g>
+    <g
+       clip-path="url(#clipPath43)"
+       id="g331">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g330" />
+    </g>
+    <g
+       clip-path="url(#clipPath44)"
+       id="g333">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g332" />
+    </g>
+    <g
+       clip-path="url(#clipPath45)"
+       id="g335">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g334" />
+    </g>
+    <g
+       clip-path="url(#clipPath46)"
+       id="g337">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g336" />
+    </g>
+    <g
+       clip-path="url(#clipPath47)"
+       id="g339">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g338" />
+    </g>
+    <g
+       clip-path="url(#clipPath48)"
+       id="g341">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g340" />
+    </g>
+    <g
+       clip-path="url(#clipPath49)"
+       id="g343">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g342" />
+    </g>
+    <g
+       clip-path="url(#clipPath50)"
+       id="g345">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g344" />
+    </g>
+    <g
+       clip-path="url(#clipPath51)"
+       id="g347">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g346" />
+    </g>
+    <g
+       clip-path="url(#clipPath52)"
+       id="g349">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g348" />
+    </g>
+    <g
+       clip-path="url(#clipPath53)"
+       id="g351">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g350" />
+    </g>
+    <g
+       clip-path="url(#clipPath54)"
+       id="g353">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g352" />
+    </g>
+    <g
+       clip-path="url(#clipPath55)"
+       id="g355">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g354" />
+    </g>
+    <g
+       clip-path="url(#clipPath56)"
+       id="g357">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g356" />
+    </g>
+    <g
+       clip-path="url(#clipPath57)"
+       id="g359">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g358" />
+    </g>
+    <g
+       clip-path="url(#clipPath58)"
+       id="g361">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g360" />
+    </g>
+    <g
+       clip-path="url(#clipPath59)"
+       id="g363">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g362" />
+    </g>
+    <g
+       clip-path="url(#clipPath60)"
+       id="g365">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g364" />
+    </g>
+    <g
+       clip-path="url(#clipPath61)"
+       id="g367">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g366" />
+    </g>
+    <g
+       clip-path="url(#clipPath62)"
+       id="g369">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g368" />
+    </g>
+    <g
+       clip-path="url(#clipPath63)"
+       id="g371">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g370" />
+    </g>
+    <g
+       clip-path="url(#clipPath64)"
+       id="g373">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g372" />
+    </g>
+    <g
+       clip-path="url(#clipPath65)"
+       id="g375">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g374" />
+    </g>
+    <g
+       clip-path="url(#clipPath66)"
+       id="g377">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g376" />
+    </g>
+    <g
+       clip-path="url(#clipPath67)"
+       id="g379">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g378" />
+    </g>
+    <g
+       clip-path="url(#clipPath68)"
+       id="g381">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g380" />
+    </g>
+    <g
+       clip-path="url(#clipPath69)"
+       id="g383">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g382" />
+    </g>
+    <g
+       clip-path="url(#clipPath70)"
+       id="g385">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g384" />
+    </g>
+    <g
+       clip-path="url(#clipPath71)"
+       id="g387">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g386" />
+    </g>
+    <g
+       clip-path="url(#clipPath72)"
+       id="g389">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g388" />
+    </g>
+    <g
+       clip-path="url(#clipPath73)"
+       id="g391">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g390" />
+    </g>
+    <g
+       clip-path="url(#clipPath74)"
+       id="g393">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g392" />
+    </g>
+    <g
+       clip-path="url(#clipPath75)"
+       id="g395">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g394" />
+    </g>
+    <g
+       clip-path="url(#clipPath76)"
+       id="g397">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g396" />
+    </g>
+    <g
+       clip-path="url(#clipPath77)"
+       id="g399">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g398" />
+    </g>
+    <g
+       clip-path="url(#clipPath78)"
+       id="g401">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g400" />
+    </g>
+    <g
+       clip-path="url(#clipPath79)"
+       id="g403">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g402" />
+    </g>
+    <g
+       clip-path="url(#clipPath80)"
+       id="g405">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g404" />
+    </g>
+    <g
+       clip-path="url(#clipPath81)"
+       id="g407">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g406" />
+    </g>
+    <g
+       clip-path="url(#clipPath82)"
+       id="g409">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g408" />
+    </g>
+    <g
+       clip-path="url(#clipPath83)"
+       id="g411">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g410" />
+    </g>
+    <g
+       clip-path="url(#clipPath84)"
+       id="g413">
+      <g
+         fill="none"
+         stroke="#cbcbcb"
+         stroke-opacity="1"
+         stroke-dasharray="1, 2"
+         stroke-dashoffset="0"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g412" />
+    </g>
+    <g
+       clip-path="url(#clipPath84)"
+       id="g415">
+      <g
+         fill="none"
+         stroke="#e15759"
+         stroke-opacity="0.294118"
+         stroke-width="2"
+         stroke-linecap="butt"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g414">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="470,0 470,648 "
+           id="polyline413" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath85)"
+       id="g417">
+      <g
+         fill="none"
+         stroke="#e15759"
+         stroke-opacity="0.294118"
+         stroke-width="2"
+         stroke-linecap="butt"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g416" />
+    </g>
+    <g
+       clip-path="url(#clipPath86)"
+       id="g419">
+      <g
+         fill="none"
+         stroke="#e15759"
+         stroke-opacity="0.294118"
+         stroke-width="2"
+         stroke-linecap="butt"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g418" />
+    </g>
+    <g
+       clip-path="url(#clipPath86)"
+       id="g421">
+      <g
+         fill="#ffffff"
+         fill-opacity="0"
+         stroke="none"
+         transform="translate(539,51)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g420">
+        <rect
+           x="0"
+           y="0"
+           width="180"
+           height="21"
+           id="rect419" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath86)"
+       id="g423"
+       transform="translate(12,-4)">
+      <g
+         fill="#ffffff"
+         fill-opacity="0"
+         stroke="#555555"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(539,51)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g422">
+        <text
+           fill="#555555"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="2"
+           y="16"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text421"
+           style="font-style:normal;font-weight:400;font-size:15px;font-family:Arial;fill:#555555;fill-opacity:1;stroke:none"><tspan
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill-rule:nonzero"
+             id="tspan474">2022 Invasion of Ukraine</tspan></text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath87)"
+       id="g425">
+      <g
+         fill="#ffffff"
+         fill-opacity="0"
+         stroke="#555555"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g424" />
+    </g>
+    <g
+       clip-path="url(#clipPath88)"
+       id="g427">
+      <g
+         fill="#ffffff"
+         fill-opacity="0"
+         stroke="#555555"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g426" />
+    </g>
+    <g
+       clip-path="url(#clipPath89)"
+       id="g429">
+      <g
+         fill="#ffffff"
+         fill-opacity="0"
+         stroke="#555555"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g428" />
+    </g>
+    <g
+       clip-path="url(#clipPath89)"
+       id="g431">
+      <g
+         fill="none"
+         stroke="#f5f5f5"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g430">
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,648 1164,648 "
+           id="polyline429" />
+        <polyline
+           fill="none"
+           vector-effect="none"
+           points="0,0 0,648 "
+           id="polyline430" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath90)"
+       id="g433">
+      <g
+         fill="none"
+         stroke="#f5f5f5"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(68,50)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g432" />
+    </g>
+    <g
+       fill="none"
+       stroke="#f5f5f5"
+       stroke-opacity="1"
+       stroke-width="1"
+       stroke-linecap="square"
+       stroke-linejoin="bevel"
+       transform="translate(68,50)"
+       font-family="Arial"
+       font-size="15px"
+       font-weight="400"
+       font-style="normal"
+       id="g434" />
+    <g
+       fill="none"
+       stroke="#333333"
+       stroke-opacity="1"
+       stroke-width="1"
+       stroke-linecap="square"
+       stroke-linejoin="bevel"
+       font-family="Arial"
+       font-size="25px"
+       font-weight="400"
+       font-style="normal"
+       id="g435"
+       transform="translate(0,-4)">
+      <text
+         fill="#333333"
+         fill-opacity="1"
+         stroke="none"
+         xml:space="preserve"
+         x="4"
+         y="32"
+         font-family="Arial"
+         font-size="25px"
+         font-weight="400"
+         font-style="normal"
+         id="text434"
+         style="font-style:normal;font-weight:400;font-size:25px;font-family:Arial;fill:#333333;fill-opacity:1;stroke:none;stroke-width:1.00157;stroke-dasharray:none"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:25px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed, Medium';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill-rule:nonzero;stroke-width:1.00157;stroke-dasharray:none"
+           id="tspan473">Combined Graph of ACLED Events, particulate, and gasses in Donetsk, UKR</tspan></text>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g437">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="25px"
+         font-weight="400"
+         font-style="normal"
+         id="g436" />
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g439"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="25px"
+         font-weight="400"
+         font-style="normal"
+         id="g438">
+        <rect
+           x="0"
+           y="0"
+           width="142"
+           height="127"
+           id="rect437" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g441"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g440">
+        <text
+           fill="#333333"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="1"
+           y="16"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text439"
+           style="font-style:normal;font-weight:400;font-size:15px;font-family:Arial;fill:#333333;fill-opacity:1;stroke:none"><tspan
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill-rule:nonzero"
+             id="tspan475">Measures</tspan></text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g443"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g442">
+        <rect
+           x="3"
+           y="21"
+           width="14"
+           height="14"
+           id="rect441" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g445"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#f28e2b"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g444">
+        <rect
+           x="3"
+           y="21"
+           width="14"
+           height="14"
+           id="rect443" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g447"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g446">
+        <text
+           fill="#333333"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="22"
+           y="34"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text445"
+           style="font-style:normal;font-weight:400;font-size:15px;font-family:Arial;fill:#333333;fill-opacity:1;stroke:none"><tspan
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+             id="tspan476">CO</tspan></text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g449"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g448">
+        <rect
+           x="3"
+           y="41"
+           width="14"
+           height="14"
+           id="rect447" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g451"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#e15759"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g450">
+        <rect
+           x="3"
+           y="41"
+           width="14"
+           height="14"
+           id="rect449" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g453"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g452">
+        <text
+           fill="#333333"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="22"
+           y="54"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text451"
+           style="font-style:normal;font-weight:400;font-size:15px;font-family:Arial;fill:#333333;fill-opacity:1;stroke:none"><tspan
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+             id="tspan477">NO2</tspan></text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g455"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g454">
+        <rect
+           x="3"
+           y="61"
+           width="14"
+           height="14"
+           id="rect453" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g457"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#76b7b2"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g456">
+        <rect
+           x="3"
+           y="61"
+           width="14"
+           height="14"
+           id="rect455" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g459"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g458">
+        <text
+           fill="#333333"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="22"
+           y="74"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text457"
+           style="font-style:normal;font-weight:400;font-size:15px;font-family:Arial;fill:#333333;fill-opacity:1;stroke:none"><tspan
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill-rule:nonzero"
+             id="tspan478">PM2.5</tspan></text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g461"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g460">
+        <rect
+           x="3"
+           y="81"
+           width="14"
+           height="14"
+           id="rect459" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g463"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#b07aa1"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g462">
+        <rect
+           x="3"
+           y="81"
+           width="14"
+           height="14"
+           id="rect461" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g465"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g464">
+        <text
+           fill="#333333"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="22"
+           y="94"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text463"
+           style="font-style:normal;font-weight:400;font-size:15px;font-family:Arial;fill:#333333;fill-opacity:1;stroke:none"><tspan
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+             id="tspan479">SO2 100</tspan></text>
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g467"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#ffffff"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g466">
+        <rect
+           x="3"
+           y="101"
+           width="14"
+           height="14"
+           id="rect465" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g469"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="#4e79a7"
+         fill-opacity="1"
+         stroke="none"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g468">
+        <rect
+           x="3"
+           y="101"
+           width="14"
+           height="14"
+           id="rect467" />
+      </g>
+    </g>
+    <g
+       clip-path="url(#clipPath91)"
+       id="g471"
+       transform="translate(1077.0845,-763.58414)">
+      <g
+         fill="none"
+         stroke="#333333"
+         stroke-opacity="1"
+         stroke-width="1"
+         stroke-linecap="square"
+         stroke-linejoin="bevel"
+         transform="translate(0,771)"
+         font-family="Arial"
+         font-size="15px"
+         font-weight="400"
+         font-style="normal"
+         id="g470">
+        <text
+           fill="#333333"
+           fill-opacity="1"
+           stroke="none"
+           xml:space="preserve"
+           x="22"
+           y="114"
+           font-family="Arial"
+           font-size="15px"
+           font-weight="400"
+           font-style="normal"
+           id="text469"
+           style="font-style:normal;font-weight:400;font-size:15px;font-family:Arial;fill:#333333;fill-opacity:1;stroke:none"><tspan
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;font-family:'Roboto Condensed';-inkscape-font-specification:'Roboto Condensed, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill-rule:nonzero"
+             id="tspan480">ACLED 100</tspan></text>
+      </g>
+    </g>
+    <g
+       fill="none"
+       stroke="#333333"
+       stroke-opacity="1"
+       stroke-width="1"
+       stroke-linecap="square"
+       stroke-linejoin="bevel"
+       transform="translate(0,771)"
+       font-family="Arial"
+       font-size="15px"
+       font-weight="400"
+       font-style="normal"
+       id="g472" />
+  </g>
+</svg>
